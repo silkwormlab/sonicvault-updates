@@ -3,15 +3,15 @@
   "build": "2026-12-07",
   "min_os": "",
   "released_at": "2026-12-07",
-  "notes": "修好原生窗口与应用图标：双击直接打开应用，不再跳浏览器",
+  "notes": "原生窗口 + 应用图标：双击直接打开应用，macOS 与 Windows 图标统一",
   "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.0.7",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.7/SonicVault-2.0.7-win64.zip",
-      "size": 10989094,
-      "sha256": "544912a05d582174cbb2d9a394177054cc1f106c7d138111d1d7d54c7903fd11"
+      "size": 11118975,
+      "sha256": "877a9cb798dbee6734240f6cc7411fc7d62c1c20d392296a798211da85e2cd90"
     },
     {
       "platform": "macos",
@@ -20,5 +20,5 @@
       "sha256": "6df43e9490cc0b2914caaca11ab3ea0bef187a3374fce8460c7da9a8bd964c2d"
     }
   ],
-  "sig": "e2320ca07e4a993d6858b2a4880377eb0d8e390b2441b4134118538443d28be7f72aeb5330deb10807c2562b62f4f73f2daf10416dcb0f462b0ab3533371db09"
+  "sig": "d282e2ca7fba4ee3e9c29f8b2f3344e2286a8c4ff8a3f2c8f3422b202b7fcf4e0e485d5267d83e4933155415b7101cc34a8c949e8183eb32d24d8dde69437e08"
 }
