@@ -1,24 +1,24 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "build": "2026-12-07",
   "min_os": "",
   "released_at": "2026-12-07",
-  "notes": "原生窗口 + 应用图标：双击直接打开应用，macOS 与 Windows 图标统一",
-  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.0.7",
+  "notes": "新增设置面板里的「检查更新」按钮；更新清单绕过 CDN 旧缓存，发版即可见。授权格式 v1，2.0.5 之后的激活码直接可用。",
+  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.0.8",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.7/SonicVault-2.0.7-win64.zip",
-      "size": 11118975,
-      "sha256": "877a9cb798dbee6734240f6cc7411fc7d62c1c20d392296a798211da85e2cd90"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.8/SonicVault-2.0.8-win64.zip",
+      "size": 11121086,
+      "sha256": "a52eebabbe54859f2974ac11fc8cce929c8025bc97e83ac6de65b355f5e672bf"
     },
     {
       "platform": "macos",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.7/SonicVault-2.0.7.dmg",
-      "size": 26451820,
-      "sha256": "6df43e9490cc0b2914caaca11ab3ea0bef187a3374fce8460c7da9a8bd964c2d"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.8/SonicVault-2.0.8.dmg",
+      "size": 26457300,
+      "sha256": "149ef4c0913d062479d347421b950d29606039606fdc5992542feaa1ca2a4ba1"
     }
   ],
-  "sig": "d282e2ca7fba4ee3e9c29f8b2f3344e2286a8c4ff8a3f2c8f3422b202b7fcf4e0e485d5267d83e4933155415b7101cc34a8c949e8183eb32d24d8dde69437e08"
+  "sig": "4758de0713a5911e5840d9d63c660fbd5ed6ec85cea98a7913f6c59cb6d9d7755549cad8647d35adada0ea50892ce426dcd7ea8fd59d016d76e7844ecd67bf0a"
 }
