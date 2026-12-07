@@ -3,7 +3,7 @@
   "build": "2026-12-07",
   "min_os": "",
   "released_at": "2026-12-07",
-  "notes": "新增应用内更新提示：右上角显示可更新版本，点开可看说明并直接下载，下载前校验 SHA256。macOS 为通用二进制，Windows 为原生窗口版。本版修好了打包环境下的 HTTPS 证书校验。",
+  "notes": "修好原生窗口与应用图标：双击直接打开应用，不再跳浏览器",
   "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.0.7",
   "critical": false,
   "downloads": [
@@ -16,9 +16,9 @@
     {
       "platform": "macos",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.7/SonicVault-2.0.7.dmg",
-      "size": 23491961,
-      "sha256": "23fbeaee70576ceb3ca221cc80d7e864fa9b553fc05d13a7f1fb59118718a622"
+      "size": 26451820,
+      "sha256": "6df43e9490cc0b2914caaca11ab3ea0bef187a3374fce8460c7da9a8bd964c2d"
     }
   ],
-  "sig": "03f58566958757952f7528e9f431027180503dedcfcc822212f67fb33989bfa6f4c6ed1a3f2c9f0652b3b2f37f6a2fe4a94dda35581464b5a897a3b50ff96907"
+  "sig": "e2320ca07e4a993d6858b2a4880377eb0d8e390b2441b4134118538443d28be7f72aeb5330deb10807c2562b62f4f73f2daf10416dcb0f462b0ab3533371db09"
 }
