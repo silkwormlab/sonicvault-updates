@@ -1,0 +1,11 @@
+{
+  "version": "2.0.6",
+  "build": "2026-12-07",
+  "min_os": "",
+  "released_at": "2026-12-07",
+  "notes": "Windows 版改为原生窗口应用：双击「素材舱.exe」开独立窗口，带应用图标，服务端由壳托管，关窗即退出。macOS 版同步提供原生窗口包（通用二进制，Intel 与 Apple 芯片都能跑）。授权与数据目录不变，激活码继续有效。",
+  "notes_url": "https://github.com/silkwormlab/SonicVaultOnline/releases/tag/v2.0.6",
+  "critical": false,
+  "downloads": [],
+  "sig": "6c2956ccefc34a73cbce7957f925fa8f882c2956bb5f21774d0c3fcc0d97ccf70544db7e871913c7f624d268fc7b14a1b6bcd044672a209ef5a7aa10efd84404"
+}
