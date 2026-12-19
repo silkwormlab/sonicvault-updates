@@ -1,24 +1,24 @@
 {
-  "version": "2.0.8",
-  "build": "2026-12-08",
+  "version": "2.1.1",
+  "build": "2026-12-19",
   "min_os": "",
-  "released_at": "2026-12-08",
-  "notes": "2.0.8 补丁版：修复下载/解析全线证书错误、视频与图片卡片拖不进剪辑时间线、站内浏览器点下载报「没有启动下载」。版本号不变，替换安装包，需重新下载。",
-  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.0.8",
+  "released_at": "2026-12-19",
+  "notes": "2.1.1 维护版：关于面板原生化、真实音频波形、拖拽视频抽帧预览、卡片操作图标统一、视频卡片空格播放、授权弹窗与视频卡片三态语义色统一；授权格式 v1，旧激活码继续有效。",
+  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.1",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.8/SonicVault-2.0.8-win64.zip",
-      "size": 11124002,
-      "sha256": "e8e496c8ae6368514dd422fe65d526fcea136300513cd77c4d61e91864d59809"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.1/SonicVault-2.1.1-win64.zip",
+      "size": 160109369,
+      "sha256": "bd4c0e5bc4e9e5d47f961d65170f92869e6475bf24af2e08ada256f0ab1829e6"
     },
     {
       "platform": "macos",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.0.8/SonicVault-2.0.8.dmg",
-      "size": 26472345,
-      "sha256": "d7b4bce0b44cef872faf157df58b66e6205cfb80006d194dcabf04afe4bc10d1"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.1/SonicVault-2.1.1.dmg",
+      "size": 131527823,
+      "sha256": "20aca6168c15b18416d1a0e6272261ea2c909d36431800b6d7cb8d496d7278a0"
     }
   ],
-  "sig": "1188eb9075378516309ebfc6e1f84a63af06f9c544883d17dbb839d5ef89a4ed181f85a11d6337188db725ddd442c4e3d14e5b95cf7fe114d58ca343c06a3007"
+  "sig": "99bf282ad728a82e62082b34602f7d712f7c066140b9827fe96f101b686a5b24051ff77e65416efafe35e777a7c521387af582e693e9490ff81eed7f0fdfbc02"
 }
