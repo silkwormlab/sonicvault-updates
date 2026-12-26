@@ -1,24 +1,30 @@
 {
-  "version": "2.1.1",
-  "build": "2026-12-19",
+  "version": "2.1.2",
+  "build": "2026-12-26",
   "min_os": "",
-  "released_at": "2026-12-19",
-  "notes": "2.1.1 维护版：关于面板原生化、真实音频波形、拖拽视频抽帧预览、卡片操作图标统一、视频卡片空格播放、授权弹窗与视频卡片三态语义色统一；授权格式 v1，旧激活码继续有效。",
-  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.1",
+  "released_at": "2026-12-26",
+  "notes": "2.1.2（阶段83重建）：修复横竖屏筛选与选中态、视频/图片自适应瀑布流与音频布局，恢复独立缩放滑块、本地索引弹窗与拖拽交互。",
+  "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.2",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.1/SonicVault-2.1.1-win64.zip",
-      "size": 160109369,
-      "sha256": "bd4c0e5bc4e9e5d47f961d65170f92869e6475bf24af2e08ada256f0ab1829e6"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win64.exe",
+      "size": 205175387,
+      "sha256": "07aec3e498028c234683ff56cbe1fa2abcc584ce8df3f06c8eee9a504e7f983c"
     },
     {
       "platform": "macos",
-      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.1/SonicVault-2.1.1.dmg",
-      "size": 131527823,
-      "sha256": "20aca6168c15b18416d1a0e6272261ea2c909d36431800b6d7cb8d496d7278a0"
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2.dmg",
+      "size": 132548590,
+      "sha256": "4cc1db3b97274a58f55c1d876914e50e5b17a6126d2191710adcf9ec2a7e0ea5"
+    },
+    {
+      "platform": "windows-arm64",
+      "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win-arm64.exe",
+      "size": 124144668,
+      "sha256": "13c8f99aa61ff9742aa94cc89aa56b9c8a865f750a7278f85ca7d5ebbed8611f"
     }
   ],
-  "sig": "99bf282ad728a82e62082b34602f7d712f7c066140b9827fe96f101b686a5b24051ff77e65416efafe35e777a7c521387af582e693e9490ff81eed7f0fdfbc02"
+  "sig": "15e045a96da5b93e2e1761a5d7c2ba5879e8080ec189b5f7fde30753d0b6dc8535c49365293a156d50cb359ccd6bedaa60f9de394782c94553991035b2315601"
 }
