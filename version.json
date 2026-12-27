@@ -2,29 +2,29 @@
   "version": "2.1.2",
   "build": "2026-12-27",
   "min_os": "",
-  "released_at": "2026-12-27T14:43:26",
-  "notes": "2.1.2（阶段83 Mac旋转索引视频预览编码器修复）：重编 Mac 双架构随包 FFmpeg 并启用 VideoToolbox H.264 编码，修复 90°/180°/270° 旋转视频本地索引预览无法播放；补齐真实旋转 H.264 编码与 FFprobe 发版硬闸，保留 Windows libopenh264 路径及既有修复。",
+  "released_at": "2026-12-27T17:52:29",
+  "notes": "2.1.2（阶段83 Mac本地索引旋转视频预览直放优先）：旋转 H.264 MP4/MOV 原片直放优先，编码不支持或播放失败时回退完整代理；修复竖屏预览比例裁切与 4 秒首段占位/等待久问题；保留 Mac VideoToolbox 与 Windows libopenh264 路径及既有修复。",
   "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.2",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win64.exe",
-      "size": 205190599,
-      "sha256": "11897290fb9a1ed0ac5aad92343a82529362ff0f94397345b522a5ffa1025d0c"
+      "size": 205209604,
+      "sha256": "9baa897d80c29855c963d0bfb02298170c1f27fba67c7f6d9153e997c16ea149"
     },
     {
       "platform": "macos",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2.dmg",
-      "size": 132760434,
-      "sha256": "d1082318bed5734abf92652b93177c1561a69235e93cf7e5265dff53a362a117"
+      "size": 132913607,
+      "sha256": "2852f78b7e6f59b9504cf73b0c265c85ae456af25bbe37c10f3d0f2678190536"
     },
     {
       "platform": "windows-arm64",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win-arm64.exe",
-      "size": 155204936,
-      "sha256": "aeea62431a08ecc008ded79b30917c28439041b9afd3dd8e4556816bfd00b50d"
+      "size": 155241297,
+      "sha256": "5418a666d4c052135fd8edcf9b169ed1385258dd0a591dbafb0e0f6d3ab59c4d"
     }
   ],
-  "sig": "a90346c2cc319a50336c4f3f2b3650854395b4fb33df8d1127797f7fd9cc0e592a507b9665ffa5d953a159918a58fa108305c737c7daaa7287c18227c3271b08"
+  "sig": "0e6f9b1e2423096cf6c433e81f539c6a94b7ba40e2c6241834d08446036ab591158468eab75d1a73b50625a836c4edfb0a82bda3e6db38baf36e372705fcd30b"
 }
