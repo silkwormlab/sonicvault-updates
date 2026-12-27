@@ -1,8 +1,8 @@
 {
   "version": "2.1.2",
-  "build": "2026-12-26",
+  "build": "2026-12-27",
   "min_os": "",
-  "released_at": "2026-12-26T22:00:00",
+  "released_at": "2026-12-27T11:55:00",
   "notes": "2.1.2（阶段83稳定地基）：修复视频旋转方向显示、本地索引空格视频预览自动播放；保留横竖屏筛选与选中态、视频/图片自适应瀑布流与音频布局、独立缩放滑块、本地索引弹窗与拖拽交互修复。",
   "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.2",
   "critical": false,
@@ -10,21 +10,21 @@
     {
       "platform": "windows",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win64.exe",
-      "size": 205177125,
-      "sha256": "8e5890c007da3eea73ca5d92ac15981020a08804c6bee9a08b422a8d7793c0e1"
+      "size": 205174996,
+      "sha256": "5a50b766c5d7506213efeab6ecc410e2f146aed937713844031195ebab42e1e1"
     },
     {
       "platform": "macos",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2.dmg",
-      "size": 132552780,
-      "sha256": "6a15426022d2db03f81348b8bfb927db3acfe90dc15391f995ceee1852018a7c"
+      "size": 132486865,
+      "sha256": "cdad836f0d2ece405cc4c5bd6406d180cba83618400a80a35ac45653c1fd5683"
     },
     {
       "platform": "windows-arm64",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win-arm64.exe",
-      "size": 155209426,
-      "sha256": "db585ba0b300c44a66e362700e67703e6e3fac98ec6016145274910e139b384d"
+      "size": 155232812,
+      "sha256": "98504a86e9dd5a2c81b708da0090778a0882e71c5cfe6d7c74878d32861b21de"
     }
   ],
-  "sig": "26c801548839a0bd0cd742dd61b1b7313fce7781493283e5a0836d3623d48b4aa3133a881e4415cee696d60d9cc00f782d445199b93332539e78d4bca648040d"
+  "sig": "266f8db0d7c08ec25218c83549a0738c95ac0c8eb8d2b008eed94ac173c711c20f884b309f30bcf04b4de1364b3fff2b29294e75bf0ecca6089526ed6ed90603"
 }
