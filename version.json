@@ -1,30 +1,30 @@
 {
   "version": "2.1.2",
-  "build": "2026-12-27",
+  "build": "2026-12-28",
   "min_os": "",
-  "released_at": "2026-12-27T20:03:08",
-  "notes": "2.1.2（build104 Mac旋转HEVC直放优先与本地索引横竖屏筛选）：本地索引旋转 HEVC MP4/MOV 原片直放优先，编码不支持或播放失败时回退完整代理；本地索引新增横屏/竖屏/横竖混合筛选，音频视图自动隐藏方向筛选；保留旋转 H.264 直放、AV1/非白名单完整代理及 Windows 既有策略。",
+  "released_at": "2026-12-28T12:52:05",
+  "notes": "2.1.2（build105 本地索引视频预览键盘控制修复）：本地索引预览对话框初始焦点不再落到关闭按钮；空格键切换视频播放/暂停并阻止误触按钮；Esc 仅关闭当前预览，不影响其他区域原有空格选择/播放快捷键。",
   "notes_url": "https://github.com/silkwormlab/sonicvault-updates/releases/tag/v2.1.2",
   "critical": false,
   "downloads": [
     {
       "platform": "windows",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win64.exe",
-      "size": 205199334,
-      "sha256": "82004df85fb989197119a6d1ea1942a86931eae12143e4166f2b164cd36a404f"
+      "size": 205206958,
+      "sha256": "dff03ab908d4cd4ee224306c2fc08f0668401d898f1f064c83a5ab33a5e37d4c"
     },
     {
       "platform": "macos",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2.dmg",
-      "size": 132910783,
-      "sha256": "74871d04ac14582e41377e9fb871dbd2ad48b8b74d5d383125a4447e91011466"
+      "size": 132912309,
+      "sha256": "655d1eb6c53fa1e472b8925cfad2af598893a86439df2cf478a970a926574b21"
     },
     {
       "platform": "windows-arm64",
       "url": "https://github.com/silkwormlab/sonicvault-updates/releases/download/v2.1.2/SonicVault-2.1.2-win-arm64.exe",
-      "size": 155248284,
-      "sha256": "cb14bd5adaabf69c5893d7fc863ce611f881d390bdd0ef2e4b501cf47b1002cd"
+      "size": 155229110,
+      "sha256": "8f81c77728136d685dba321ce1e155ac547dfef34462d95bdd43f70f481069cd"
     }
   ],
-  "sig": "910198203e3a29d8e55cad53c4f9a00c807b7eba1b0e6f7a2c2cf5f1f8146fb27a82074954314e276018eef0e1d99682ac12f291032e276849efc6509ade0b0e"
+  "sig": "5fb686c8e3ef350b7167901bf99b159736e81a89b5bb343bef8bc87588f222828e26b982cdc76708ca8095ad361214d36b7d0737c1b1ee198e86113fe3aee60d"
 }
